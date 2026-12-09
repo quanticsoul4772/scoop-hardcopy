@@ -1,0 +1,14 @@
+{
+    "version": "0.1.0",
+    "description": "Hardcopy for Claude Code: working state that survives compaction and /clear. Not affiliated with or endorsed by Anthropic.",
+    "homepage": "https://github.com/quanticsoul4772/hardcopy",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/quanticsoul4772/hardcopy/releases/download/v0.1.0/hardcopy-0.1.0-x86_64-pc-windows-msvc.zip",
+            "hash": "e9cd71719c2873c153d894f77b46c0cdbad694662ce5b1d727d3e964cb3c3b58"
+        }
+    },
+    "bin": "hardcopy.exe",
+    "notes": "If you do not use the Hardcopy plugin for Claude Code, run `hardcopy install` to add the hooks. With the plugin, do not run it: the plugin already registers the hooks."
+}
