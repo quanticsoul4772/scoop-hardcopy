@@ -1,12 +1,12 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Hardcopy for Claude Code: working state that survives compaction and /clear. Not affiliated with or endorsed by Anthropic.",
     "homepage": "https://github.com/quanticsoul4772/hardcopy",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/quanticsoul4772/hardcopy/releases/download/v0.1.1/hardcopy-0.1.1-x86_64-pc-windows-msvc.zip",
-            "hash": "9e6cda230c7df33fff1654441f827e7c45d80d0fc8f04e1eb7e06dcd1b7db805"
+            "url": "https://github.com/quanticsoul4772/hardcopy/releases/download/v0.1.2/hardcopy-0.1.2-x86_64-pc-windows-msvc.zip",
+            "hash": "13e3a4d321b7889a80997aa77aa879c34c8feb5cb358790dad196d89b99d8fc0"
         }
     },
     "bin": "hardcopy.exe",
